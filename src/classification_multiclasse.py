@@ -21,7 +21,7 @@ def executar_classificacao_multiclasse():
     df = pd.read_csv('data/processed/dados_processados.csv')
     
     # Garantir que estamos usando apenas as 4 classes principais
-    classes_alvo = ['aves', 'reptiles', 'mammals', 'amphibians']
+    classes_alvo = ['birds', 'reptiles', 'mammals', 'amphibians']
     df = df[df['classe'].isin(classes_alvo)].copy()
 
     # Separação de X e y
